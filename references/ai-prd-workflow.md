@@ -1,6 +1,6 @@
 # AI PRD 工作流程
 
-> 來源：產品經理人生 Substack (2026-01)
+> 來源：[Darren's Substack](https://substack.com/home/post/p-183445347) (2026-01)
 > 核心轉變：PM 從「寫文件」→「定義邊界 + 審查邏輯 + 注入商業靈魂」
 
 ---
