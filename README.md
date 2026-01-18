@@ -39,6 +39,86 @@ Or natural triggers:
 - "Analyze this feature request"
 - "Plan the roadmap"
 
+## Use Cases
+
+### 1. Write a PRD with AI Collaboration
+
+```
+You: I need a PRD for a user notification system
+
+Claude: [Loads skill, asks for context/boundaries]
+        → Generates draft with edge cases
+        → You review and refine
+        → Output: Full PRD with JSON Schema + Sequence Diagram
+```
+
+### 2. Analyze Feature Request
+
+```
+You: Should we add dark mode? Here's the user feedback...
+
+Claude: [Applies RICE scoring]
+        → Impact vs Effort analysis
+        → Risk assessment
+        → Recommendation with rationale
+```
+
+### 3. Perspective Switching
+
+```
+You: Convert this PRD for my engineering team
+
+Claude: → Strips business context
+        → Adds Mermaid sequence diagram
+        → Outputs JSON Schema for API
+        → Includes sample request/response
+```
+
+```
+You: I need an executive summary for my CEO
+
+Claude: → Risk Assessment Matrix
+        → Business impact analysis
+        → Decision points highlighted
+        → Cost/benefit summary
+```
+
+### 4. Edge Case Discovery
+
+```
+You: What edge cases should I consider for this payment flow?
+
+Claude: → Lists 5+ edge cases
+        → Bank API timeout handling
+        → Partial payment scenarios
+        → Currency conversion errors
+        → Refund edge cases
+```
+
+## How It Works
+
+```
+┌─────────────────────────────────────────────────────┐
+│  1. You provide: Context, Goals, Boundaries         │
+└─────────────────────┬───────────────────────────────┘
+                      ▼
+┌─────────────────────────────────────────────────────┐
+│  2. AI generates: Draft PRD with edge cases         │
+└─────────────────────┬───────────────────────────────┘
+                      ▼
+┌─────────────────────────────────────────────────────┐
+│  3. You review: Logic, scenarios, consistency       │
+└─────────────────────┬───────────────────────────────┘
+                      ▼
+┌─────────────────────────────────────────────────────┐
+│  4. Iterate: Refine until complete                  │
+└─────────────────────┬───────────────────────────────┘
+                      ▼
+┌─────────────────────────────────────────────────────┐
+│  5. Transform: Engineer view / Executive view       │
+└─────────────────────────────────────────────────────┘
+```
+
 ## Structure
 
 ```
