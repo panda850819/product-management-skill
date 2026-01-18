@@ -67,7 +67,12 @@ product-management-skill/
 
 ## 致謝
 
-AI PRD 工作流方法論靈感來自 [Darren 的文章](https://substack.com/home/post/p-183445347)，分享 AI 增強產品管理的實戰心得。
+**AI PRD 工作流**：靈感來自 [Darren 的文章](https://substack.com/home/post/p-183445347)，核心概念包含「定義邊界 → AI 生成 → PM 審查 → 視角轉換」以及決策風險暴露。
+
+**經典方法論**：補充整合業界公認的 PM 框架：
+- Marty Cagan (SVPG)：Problem space vs Solution space、Discovery vs Delivery
+- Teresa Torres：Continuous Discovery、Opportunity Solution Trees
+- Clayton Christensen：Jobs to be Done
 
 ## 授權
 

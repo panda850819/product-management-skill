@@ -67,7 +67,12 @@ product-management-skill/
 
 ## Credits
 
-The AI PRD workflow methodology is inspired by [Darren's article](https://substack.com/home/post/p-183445347) on AI-augmented product management practices.
+**AI PRD Workflow**: Inspired by [Darren's article](https://substack.com/home/post/p-183445347) on AI-augmented product management - the core concepts of "define boundaries → AI generates → PM reviews → perspective switching" and decision risk exposure.
+
+**Classic Methodologies**: Supplemented with established PM frameworks:
+- Marty Cagan (SVPG): Problem space vs Solution space, Discovery vs Delivery
+- Teresa Torres: Continuous Discovery, Opportunity Solution Trees
+- Clayton Christensen: Jobs to be Done
 
 ## License
 
