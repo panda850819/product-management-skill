@@ -28,16 +28,11 @@ ln -s $(pwd)/product-management-skill ~/.claude/skills/product-management
 
 ## 使用
 
-在 Claude Code 中：
-
-```
-/product-management
-```
-
-或自然觸發：
-- 「幫我寫 PRD」
-- 「分析這個功能需求」
-- 「規劃 roadmap」
+| 方式 | 範例 |
+|------|------|
+| Slash command | `/product-management` |
+| 關鍵詞觸發 | 「幫我寫 PRD」、「分析這個 feature request」 |
+| 自然語言 | 「這個功能需求怎麼評估」、「規劃下季 roadmap」 |
 
 ## 使用案例
 
@@ -93,6 +88,36 @@ Claude：→ 列出 5+ 邊緣案例
         → 部分付款情境
         → 匯率轉換錯誤
         → 退款邊緣案例
+```
+
+### 5. 一致性檢查
+
+```
+你：檢查這份 PRD 有沒有一致性問題
+
+Claude：→ 掃描術語衝突
+        → 「第 12 行用 'ETH'，但第 45 行用 'Ethereum' - 要統一嗎？」
+        → 「金額單位不一致：wei (第 23 行) vs ETH (第 67 行)」
+        → 「角色命名：'user' vs 'customer' vs '用戶' - 選一個」
+        → 輸出需要修正的清單
+```
+
+### 6. 決策風險評估
+
+```
+你：有哪些風險應該提醒 stakeholders？
+
+Claude：→ 成本擴展風險
+        「成本會隨用量非線性成長嗎？
+         目前：$0.01/tx → 100 倍量時：$2.50/tx（不是 $1.00）」
+
+        → Fallback 影響分析
+        「如果支付 API 掛掉：影響體驗還是營收？
+         建議：這會影響營收 - 需要 P0 SLA」
+
+        → 責任歸屬
+        「如果 AI agent 做錯決定，誰負責？
+         上線前標記給法務審查」
 ```
 
 ## 運作流程

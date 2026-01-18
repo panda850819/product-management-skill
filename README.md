@@ -28,16 +28,11 @@ ln -s $(pwd)/product-management-skill ~/.claude/skills/product-management
 
 ## Usage
 
-In Claude Code:
-
-```
-/product-management
-```
-
-Or natural triggers:
-- "Help me write a PRD"
-- "Analyze this feature request"
-- "Plan the roadmap"
+| Method | Example |
+|--------|---------|
+| Slash command | `/product-management` |
+| Keyword trigger | "Help me write a PRD", "Analyze this feature request" |
+| Natural language | "How should I evaluate this feature?", "Plan next quarter's roadmap" |
 
 ## Use Cases
 
@@ -93,6 +88,36 @@ Claude: → Lists 5+ edge cases
         → Partial payment scenarios
         → Currency conversion errors
         → Refund edge cases
+```
+
+### 5. Consistency Check
+
+```
+You: Review this PRD for consistency issues
+
+Claude: → Scans for terminology conflicts
+        → "Line 12 says 'ETH', but line 45 uses 'Ethereum' - standardize?"
+        → "Amount unit inconsistent: wei (line 23) vs ETH (line 67)"
+        → "Role naming: 'user' vs 'customer' vs '用戶' - pick one"
+        → Outputs checklist of fixes needed
+```
+
+### 6. Decision Risk Assessment
+
+```
+You: What risks should I flag for stakeholders?
+
+Claude: → Cost scaling risk
+        "Will costs grow non-linearly with usage?
+         Current: $0.01/tx → At 100x volume: $2.50/tx (not $1.00)"
+
+        → Fallback impact analysis
+        "If payment API fails: UX degradation or revenue loss?
+         Recommendation: This affects revenue - needs P0 SLA"
+
+        → Responsibility attribution
+        "If AI agent makes wrong decision, who is accountable?
+         Flag for legal review before launch"
 ```
 
 ## How It Works
